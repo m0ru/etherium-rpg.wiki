@@ -20,9 +20,9 @@ Kleinere Fahrzeuge erhalten je Größenkategorie +1 Handling und Speed gegenübe
 
 Damit nicht alle dauernd nur *Drive* würfeln, haben Fahrzeuge Eigenschaften. Diese sind typischerweise im Bereich -1 bis +1 und werden auf die entsprechenden Würfe der Fahrer_innen drauf gerechnet. Gewöhnlicherweise hat ein Fahrzeug je 2 Eigenschaften auf +1, 0 und -1.
 
-*   Handling: Wie gut das Fahrzeug lenkbar ist, wie enge Kurven es fahren kann und so weiter. Wenns darum geht etwas auszuweichen oder gefährliche Strecken zu befahren.
+*   Handling: Wie gut das Fahrzeug lenkbar ist, wie enge Kurven es fahren kann und so weiter. Wenns darum geht etwas auszuweichen oder gefährliche Strecken zu befahren (enge Serpentinen den Berg rauf, rauhes Gelände ist eher Robustness).
 *   Speed: Beschleunigung und Geschwindigkeit. Yay Verfolgungsjagden!
-*   Robustness: Wie viel das Fahrzeug aushält. Gibt Stressboxen, aber auch wenn zB im Hagel oder Sturm gefahren wird.
+*   Robustness: Wie viel das Fahrzeug aushält. Gibt Stressboxen, aber auch wenn zB im Hagel oder Sturm gefahren wird. Und wie leicht etwas kaputt geht, wenn man zB irgendwo hinunter springt.
 *   Range: Wie weit das Fahrzeug ohne tanken auskommt. 0 ist ungefähr 1000km, -1 = 500km und +1 = 2000km.
 *   Style: Wenn das Fahrzeug jemanden beeindrucken, einschüchtern oder überzeugen soll ("Ja, wir gehören hier hin.").
 *   Stealth: Wie leise und unauffällig das Fahrzeug sein kann.
