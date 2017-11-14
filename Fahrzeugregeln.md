@@ -37,7 +37,7 @@ Das gilt natürlich nur für wichtige Fahrzeuge, Nameless NPCs haben vermutlich 
 
 Diese ersetzen quasi Stunts, und sind Dinge die dieses Fahrzeug von einem normalen Fahrzeug unterscheiden. Zum Beispiel:
 
-*   **Waffenplattform:** Eine am Dach befestigte Waffe kann von einem Passagier bedient werden. Die Person, die fährt, kann nicht gleichzeitig schießen.
+*   **Waffenplattform:** Eine am Dach befestigte Waffe kann von einem Passagier bedient werden (mit *Shoot*). Die Person, die fährt, kann nicht gleichzeitig schießen.
 *   **Frontwaffe:** Eine Waffe, die nur nach vorne schießt, aber von der Fahrerin bedient werden kann. Das Ziel muss sich vor dem Fahrzeug befinden, eventuell muss eins dafür *Create an Advantage* würfeln. Der Angriffswurf erfolgt mit *Drive + Handling*.
 *   **Stacheln zum Rammen:** Vorne am Fahrzeug montiert. Angriff: *Drive + Speed*. Wenn sich das Ziel nicht (von der Angreiferin weg) bewegt, +2 Schaden und das angreifende Fahrzeug erhält eine Mild Consequence. Wenn sich das Ziel und die Angreiferin aufeinander zubewegen, stattdessen +4 Schaden und eine Moderate Consequence.
 *   **Kreissägen auf der Seite:** Um ein Fahrzeug von der Seite anzugreifen. Muss korrekt Positioniert sein (wie bei Frontwaffe). Angriff: *Drive + Handling*.
