@@ -3,7 +3,7 @@
 *   Auto!
 *   ab durchs wasteland! nach paris!
 *   4 Achsen -> 8 Räder
-*   ​
+*   ​*Anmerkung: Wir haben gerade Roland's Nuklearreaktor Supermotor Dingsbums eingebaut. Das ist hier nicht eingerechnet und macht den Range Stat bissi hinfällig.*
 
 ## Aspekte
 
