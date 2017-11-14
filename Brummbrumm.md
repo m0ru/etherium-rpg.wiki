@@ -16,7 +16,7 @@
 *   Handling: -1
 *   Speed: -1
 *   Robustness: +1
-*   Range: +1
+*   Power: +1
 *   Style: 0
 *   Stealth: 0
 
