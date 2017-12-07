@@ -51,6 +51,7 @@
 * Leichter, dunkler Mantel
 * Tasche mit Laborausrüstung und anderen Utensilien
 * Augmentierte Pistole
+* [[Roland’s Journal]]
 
 # Background
 
