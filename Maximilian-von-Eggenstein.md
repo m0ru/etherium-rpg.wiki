@@ -32,6 +32,8 @@ Sucht in [[Rudolf Kern]] und [[Leopold Friedenstahl]] eine Vaterfigur, weil der 
 2: [Athletics][skills_athletics] | [Drive][skills_drive] | [Will][skills_will]  
 1: [Contacts][skills_contacts] | [Stealth][skills_stealth] | [Scholarship][skills_scholarship] (Military Tactics) | [Engineering][skills_engineering] | [Empathy][skills_empathy]
 
+Summe 28
+
 # Stunts 
 
 **Ich fordere Satisfaktion!**  
