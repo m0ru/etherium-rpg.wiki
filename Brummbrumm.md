@@ -9,6 +9,7 @@
 
 *   Konzept: **Gepanzertes Unlands-Erkundungsfahrzeug**
 *   Konsequenzen: Mild und Moderate
+*   Moderate consequence: Reifen kaputt
 *   Stress: 3
 
 ## Skills
