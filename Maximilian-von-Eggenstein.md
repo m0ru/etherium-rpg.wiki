@@ -46,14 +46,14 @@ Erhalte +3 auf einen Angriff mit Schieß, wenn eine Feuerwaffe verwendet wird, w
 
 ## Damage
 
-1:  
+1: x   
 2:  
 3:   
-4: x  
+4:   
 
 ## Consequences
 
-2: Streifschuss  
+2:    
 4:  
 6:
 
