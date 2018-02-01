@@ -58,7 +58,7 @@
 * Physical Stress Boxes: [ ] [ ] [ ]
 * Mental Stress Boxes: [ ] [ ] [ ]
 * mild consequence:
-* moderate consequence: rechter Arm in der Schlinge
+* moderate consequence:
 * severe consequence:
 
 ## Stunts
