@@ -47,7 +47,7 @@ Erhalte +3 auf einen Angriff mit Schieß, wenn eine Feuerwaffe verwendet wird, w
 ## Damage
 
 1: x   
-2:  
+2: x  
 3:   
 4:   
 
