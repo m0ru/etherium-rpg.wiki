@@ -48,13 +48,13 @@ Erhalte +3 auf einen Angriff mit Schieß, wenn eine Feuerwaffe verwendet wird, w
 
 1: x   
 2: x  
-3:   
-4:   
+3: x  
+4: x  
 
 ## Consequences
 
 2:    
-4:  
+4: Kopfwunde  
 6:
 
 ## State
