@@ -13,7 +13,7 @@ Namen:
 8. Tinkle (:heart: Wicked, Lotus)
 9. Vex - von den Geiseln übergelaufen (:heart: Wicked)
 10. Slime
-11. Jester (:heart: Patch)
+11. Jester - Gitarre (:heart: Patch)
 
 inklusive 6 autos
 
