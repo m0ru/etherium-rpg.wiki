@@ -1,5 +1,5 @@
 - Aspekt: *Queere Raider*
-- Trouble: *Gewalttendenz*
+- Trouble: *Poor Impulse Control*
 
 Namen:
 
