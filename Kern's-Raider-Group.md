@@ -16,3 +16,5 @@ Namen:
 11. Jester (:heart: Patch)
 
 inklusive 6 autos
+
+Beitreten heißt, den Raidern was mit bringen und seinen Wert beweisen. Also meistens: Familie umbringen und ihr Zeug nehmen. Wurden ja sowieso nicht akzeptiert/verstoßen.
