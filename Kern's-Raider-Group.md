@@ -4,15 +4,15 @@
 Namen:
 
 1. Hive - Vorarbeiter
-2. Patch - Medic
-3. Puzzle
-4. Box
-5. Wicked
-6. Lotus
+2. Patch - Medic (:heart: Jester)
+3. Puzzle (:heart: Box)
+4. Box (:heart: Puzzle)
+5. Wicked (:heart: Tinkle, Vex)
+6. Lotus (:heart: Tinkle)
 7. Blob
-8. Tinkle
-9. Vex
+8. Tinkle (:heart: Wicked, Lotus)
+9. Vex - von den Geiseln übergelaufen (:heart: Wicked)
 10. Slime
-11. Jester
+11. Jester (:heart: Patch)
 
 inklusive 6 autos
