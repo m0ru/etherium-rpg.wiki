@@ -1,12 +1,18 @@
-* Aspekt: *Queere Raider*
-* Trouble: *Gewalttendenz*
+- Aspekt: *Queere Raider*
+- Trouble: *Gewalttendenz*
 
 Namen:
 
-* Hive - Vorarbeiter
-* Patch - Medic
-* Puzzle
-* Box
-* Wicked
-* Lotus
-* Blob
+1. Hive - Vorarbeiter
+2. Patch - Medic
+3. Puzzle
+4. Box
+5. Wicked
+6. Lotus
+7. Blob
+8. Tinkle
+9. Vex
+10. Slime
+11. Jester
+
+inklusive 6 autos
