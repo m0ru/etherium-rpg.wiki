@@ -46,16 +46,16 @@ Erhalte +3 auf einen Angriff mit Schieß, wenn eine Feuerwaffe verwendet wird, w
 
 ## Damage
 
-1: x   
-2: x  
+1:    
+2:   
 3: x  
-4: x  
+4:   
 
 ## Consequences
 
-2:    
-4: Kopfwunde  
-6:
+2: Kopfwunde   
+4:   
+6: Polytrauma  
 
 ## State
 
