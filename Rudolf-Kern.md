@@ -2,7 +2,7 @@
 
 * Name: **Rudolf Kern**
 * Spieler: **Alex**
-* Refresh: **6**
+* Refresh: **4**
 * Alter: **27**
 * Größe: **185cm**
 * Sprachen: Deutsch, Französisch, Tschechisch
@@ -73,6 +73,14 @@
     * +2 auf Scholarship wenn es um Verwundungen an Menschen geht.
 * Die Feinde meiner Feinde …
     * +2 auf Contacts um Leute zu finden, die meinen Feinden schaden wollen.
+
+## Extra: Fuchsmaske
+
+* Konzept: einschüchternde Fuchs-/gasmaske
+* Trouble: Morality Dampening
+* Stunt: macht eindruck, +2 zu provoke in kampfsituation
+* Stunt: ethriumgas erlaubt provoke würfe wenns was mit angst zu tun hat, auch wenn das normal nicht möglich wäre (zB wenn sich alle abschießen)
+
 
 ## Log
 
