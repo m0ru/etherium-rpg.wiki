@@ -10,7 +10,7 @@ Namen:
 5. Wicked (:heart: Tinkle, Vex)
 6. ~~Lotus (:heart: Tinkle)~~
 7. Blob
-8. Tinkle (:heart: Wicked, Lotus)
+8. ~~Tinkle (:heart: Wicked, Lotus)~~
 9. Vex - von den Geiseln übergelaufen (:heart: Wicked)
 10. ~~Slime~~
 11. Jester - Gitarre (:heart: Patch)
